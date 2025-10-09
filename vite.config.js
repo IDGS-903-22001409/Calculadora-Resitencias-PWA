@@ -46,10 +46,6 @@ export default defineConfig({
             sizes: "284x284",
           },
           {
-            src: "/public/assets/windows11/Square150x150Logo.scale-100.png",
-            sizes: "150x150",
-          },
-          {
             src: "/public/assets/windows11/Square150x150Logo.scale-125.png",
             sizes: "188x188",
           },
